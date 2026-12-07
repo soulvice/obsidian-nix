@@ -1,13 +1,8 @@
 {
-  "a-my-island": {
-    "repo": "vinvinvin444/A-My-Island-Releases",
-    "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:47Z"
-  },
   "ai-nutrition-tracker": {
     "repo": "rnaidenov/obsidian-ai-nutrition-tracker-plugin",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:11Z"
+    "since": "2026-12-07T10:52:49Z"
   },
   "aibirthday-video-generator": {
     "repo": "hanshs474/abvg-obsidian",
@@ -32,7 +27,7 @@
   "calculator-pro": {
     "repo": "hoangminhcv2000/obsidian-calculator-pro",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:24Z"
+    "since": "2026-12-07T10:53:00Z"
   },
   "canvas-task-importer": {
     "repo": "jordaeday/canvas-task-importer",
@@ -62,7 +57,7 @@
   "companion-mcp": {
     "repo": "yama662607/obsidian-companion-mcp",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:14Z"
+    "since": "2026-12-07T10:52:51Z"
   },
   "content-addressed-attachments": {
     "repo": "natescarlet/obsidian-content-addressed-attachments",
@@ -72,7 +67,7 @@
   "crosspost-studio": {
     "repo": "yorha2b0826/crosspost-studio",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:35Z"
+    "since": "2026-12-07T10:53:09Z"
   },
   "daily-five": {
     "repo": "0libote/daily-five",
@@ -82,22 +77,17 @@
   "daily-note-creator": {
     "repo": "mario-holubar/obsidian-daily-note-creator",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:07Z"
+    "since": "2026-12-07T10:52:46Z"
   },
   "emaki-video-generator": {
     "repo": "hanshs474/emaki-obsidian",
     "error": "no GitHub releases found",
     "since": "2026-11-23T09:53:51Z"
   },
-  "excalidraw-mcp-antidian": {
-    "repo": "quangliz/excalidraw-mcp-obsidian-plugin",
-    "error": "failed to hash main.js",
-    "since": "2026-11-30T11:30:58Z"
-  },
   "flashcard-learning": {
     "repo": "gaetanmuck/obsidian-flashcard-learning",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:05Z"
+    "since": "2026-12-07T10:52:45Z"
   },
   "fleeting-notes-obsidian": {
     "repo": "fleetingnotes/fleeting-notes-obsidian",
@@ -107,7 +97,7 @@
   "flomo-zip-import": {
     "repo": "iblinkq/Flomo2Obsidian",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:30:45Z"
+    "since": "2026-12-07T10:54:01Z"
   },
   "free-image-to-video": {
     "repo": "hanshs474/fitv-obsidian",
@@ -127,7 +117,7 @@
   "hemingway-mode": {
     "repo": "jobedom/obsidian-hemingway-mode",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:07Z"
+    "since": "2026-12-07T10:52:46Z"
   },
   "hexo-auto-updater": {
     "repo": "lifeodyssey/obsidian-hexo-auto-update",
@@ -142,22 +132,22 @@
   "hugo-sync": {
     "repo": "crayhuang/Obsidian-Hugo-Sync",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:08Z"
+    "since": "2026-12-07T10:52:47Z"
   },
   "image-share": {
     "repo": "iqijun/obsidian-image-share",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:10Z"
+    "since": "2026-12-07T10:52:48Z"
   },
   "incremental-reading-toolkit": {
     "repo": "kja140/incremental-reading",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:31Z"
+    "since": "2026-12-07T10:53:05Z"
   },
   "infostacker": {
     "repo": "taskscape/InfostackerPlugin",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:08Z"
+    "since": "2026-12-07T10:52:46Z"
   },
   "inkflow": {
     "repo": "quangnd159/inkflow",
@@ -167,7 +157,7 @@
   "jpeg-xl": {
     "repo": "jackskip22/rapier-plugins",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:30:23Z"
+    "since": "2026-12-07T10:53:52Z"
   },
   "jujutsu-sync": {
     "repo": "daemon-404/obsidian-jujutsu-sync",
@@ -177,7 +167,7 @@
   "kakoune": {
     "repo": "yukaii/codemirror-kakoune",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:39Z"
+    "since": "2026-12-07T10:53:11Z"
   },
   "kavel-image-generator": {
     "repo": "hanshs474/kavel-obsidian",
@@ -187,32 +177,27 @@
   "kindle-transformation": {
     "repo": "tristan0929/Kindle-Transformation",
     "error": "failed to hash manifest.json",
-    "since": "2026-11-30T11:29:13Z"
+    "since": "2026-12-07T10:52:51Z"
   },
   "letterboxd-mirror": {
     "repo": "diego-vicente/obsidian-letterboxd-mirror-plugin",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:17Z"
+    "since": "2026-12-07T10:52:54Z"
   },
   "lightbox": {
     "repo": "jackcipher/obsidian-lightbox",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:17Z"
+    "since": "2026-12-07T10:52:54Z"
   },
   "linb-sync": {
     "repo": "linb-dev/SYNC-PUBLIC",
     "error": "no GitHub releases found",
     "since": "2026-10-26T06:57:11Z"
   },
-  "lingxi-bridge": {
-    "repo": "cyber-bike1949/LingXi1949",
-    "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:42Z"
-  },
   "local-graphql": {
     "repo": "twistoy/obsidian-local-graphql",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:06Z"
+    "since": "2026-12-07T10:52:46Z"
   },
   "locale-mirror": {
     "repo": "exekit-dev/Locale-Mirror",
@@ -222,7 +207,7 @@
   "magneto": {
     "repo": "vishal-go/magneto",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:20Z"
+    "since": "2026-12-07T10:52:57Z"
   },
   "md-journal": {
     "repo": "timspace-bot/md-journal",
@@ -232,12 +217,17 @@
   "memos-ai-sync-plus": {
     "repo": "erbanku/obsidian-memos-ai-sync",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:19Z"
+    "since": "2026-12-07T10:52:56Z"
   },
   "misskey-connector": {
     "repo": "minimarimo3/Obsidian-plugin-for-Misskey",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:07Z"
+    "since": "2026-12-07T10:52:46Z"
+  },
+  "monolithos": {
+    "repo": "silas-zhen/monolithos-plugin",
+    "error": "no GitHub releases found",
+    "since": "2026-12-07T09:39:33Z"
   },
   "movoa-video-generator": {
     "repo": "hanshs474/movoa-obsidian",
@@ -252,17 +242,17 @@
   "obsidian-fuzzytag": {
     "repo": "adriandersen/obsidian-fuzzytag",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:05Z"
+    "since": "2026-12-07T10:52:44Z"
   },
   "obsidian-gitlab-issues": {
     "repo": "benr77/obsidian-gitlab-issues",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:04Z"
+    "since": "2026-12-07T10:52:44Z"
   },
   "obsiminal": {
     "repo": "mainhatduy/obsiminal",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:40Z"
+    "since": "2026-12-07T10:53:12Z"
   },
   "page-gallery": {
     "repo": "tokenshift/obsidian-page-gallery",
@@ -272,12 +262,12 @@
   "peerpedia": {
     "repo": "peerpedia/peerpedia",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:30:46Z"
+    "since": "2026-12-07T10:54:01Z"
   },
   "pi-ide-context": {
     "repo": "andy8647/pi-ide-context",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:44Z"
+    "since": "2026-12-07T10:53:17Z"
   },
   "progress-clocks": {
     "repo": "tokenshift/obsidian-progress-clocks",
@@ -292,32 +282,37 @@
   "publy": {
     "repo": "turlamai/publy",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:30:54Z"
+    "since": "2026-12-07T10:54:03Z"
   },
   "python-lab-plugin": {
     "repo": "cristianvasquez/obsidian-lab",
     "error": "no GitHub releases found",
     "since": "2026-04-04T09:43:18Z"
   },
+  "sequence": {
+    "repo": "imrezaalie/Sequence",
+    "error": "failed to hash main.js",
+    "since": "2026-12-07T10:54:10Z"
+  },
   "solo-ttrpg-notation": {
     "repo": "zeruhur/obsidian-lonelog",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:17Z"
+    "since": "2026-12-07T10:52:54Z"
   },
   "spark": {
     "repo": "crossgen-ai-public/crossgen-spark-obsidian-plugin",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:16Z"
+    "since": "2026-12-07T10:52:53Z"
   },
   "split-web-viewer-modifier": {
     "repo": "hucy/split-link-router",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:12Z"
+    "since": "2026-12-07T10:52:50Z"
   },
   "sun-home": {
     "repo": "shiyi-sun/obsidian-plugins-sun-home",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:30:08Z"
+    "since": "2026-12-07T10:53:39Z"
   },
   "ticktick-quickadd-task": {
     "repo": "heymoosh/ticktick-quick-add-obsidian",
@@ -332,7 +327,7 @@
   "type-zen-mode": {
     "repo": "ilgamgabdullin/obsidian-typezen",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:08Z"
+    "since": "2026-12-07T10:52:47Z"
   },
   "veida-image-generator": {
     "repo": "hanshs474/veida-obsidian",
@@ -357,12 +352,12 @@
   "window-collapse": {
     "repo": "gquental/obsidian-window-collapse",
     "error": "failed to hash manifest.json",
-    "since": "2026-11-30T11:29:04Z"
+    "since": "2026-12-07T10:52:44Z"
   },
   "xhs-product-search": {
     "repo": "gitbins/xhs-product-search",
     "error": "failed to hash main.js",
-    "since": "2026-11-30T11:29:52Z"
+    "since": "2026-12-07T10:53:23Z"
   },
   "zotero-library": {
     "repo": "kndaniel/Zotero-Library",
