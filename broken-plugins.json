@@ -2,7 +2,7 @@
   "ai-nutrition-tracker": {
     "repo": "rnaidenov/obsidian-ai-nutrition-tracker-plugin",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:49Z"
+    "since": "2026-12-14T17:19:40Z"
   },
   "aibirthday-video-generator": {
     "repo": "hanshs474/abvg-obsidian",
@@ -19,6 +19,76 @@
     "error": "no GitHub releases found",
     "since": "2026-04-04T09:46:32Z"
   },
+  "annotator-json-export": {
+    "repo": "theluckystrike/annotator-json-export",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:51Z"
+  },
+  "auto-daily-note": {
+    "repo": "litegral/auto-daily-note",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T15:21:55Z"
+  },
+  "bases-checkbox-router": {
+    "repo": "theluckystrike/bases-checkbox-router",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:50Z"
+  },
+  "bases-date-backlinks": {
+    "repo": "theluckystrike/bases-date-backlinks",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:29:13Z"
+  },
+  "bases-descendant-filter": {
+    "repo": "theluckystrike/bases-descendant-filter",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:28:30Z"
+  },
+  "bases-freeze-panes": {
+    "repo": "theluckystrike/bases-freeze-panes",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:50Z"
+  },
+  "bases-link-graph": {
+    "repo": "theluckystrike/bases-link-graph",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:53Z"
+  },
+  "bases-manual-order": {
+    "repo": "theluckystrike/bases-manual-order",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:29:12Z"
+  },
+  "bases-multi-edit": {
+    "repo": "theluckystrike/bases-multi-edit",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:29:12Z"
+  },
+  "bases-note-templates": {
+    "repo": "theluckystrike/bases-note-templates",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:53Z"
+  },
+  "bases-read-only": {
+    "repo": "theluckystrike/bases-read-only",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:19Z"
+  },
+  "bases-transpose-table": {
+    "repo": "theluckystrike/bases-transpose-table",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:13Z"
+  },
+  "bases-view-tabs": {
+    "repo": "theluckystrike/bases-view-tabs",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:29:13Z"
+  },
+  "bibliography-path-audit": {
+    "repo": "theluckystrike/bibliography-path-audit",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:50Z"
+  },
   "bibtex-manager": {
     "repo": "akopdev/obsidian-bibtex-manager",
     "error": "failed to hash main.js",
@@ -27,17 +97,32 @@
   "calculator-pro": {
     "repo": "hoangminhcv2000/obsidian-calculator-pro",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:53:00Z"
+    "since": "2026-12-14T17:19:51Z"
+  },
+  "callout-table-footnotes": {
+    "repo": "theluckystrike/callout-table-footnotes",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:55Z"
   },
   "canvas-task-importer": {
     "repo": "jordaeday/canvas-task-importer",
     "error": "no GitHub releases found",
     "since": "2026-04-04T09:50:22Z"
   },
+  "chapter-batch-export": {
+    "repo": "theluckystrike/chapter-batch-export",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:24Z"
+  },
   "character-companion": {
     "repo": "devilsurvivor2/character-companion",
     "error": "no GitHub releases found",
     "since": "2026-11-23T09:34:40Z"
+  },
+  "cherrytree-import": {
+    "repo": "theluckystrike/cherrytree-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:23Z"
   },
   "code-folding": {
     "repo": "mr-pounds/code-folding",
@@ -54,20 +139,45 @@
     "error": "no GitHub releases found",
     "since": "2026-11-23T09:43:06Z"
   },
+  "colornote-backup-import": {
+    "repo": "theluckystrike/colornote-backup-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:47Z"
+  },
   "companion-mcp": {
     "repo": "yama662607/obsidian-companion-mcp",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:51Z"
+    "since": "2026-12-14T17:19:44Z"
   },
   "content-addressed-attachments": {
     "repo": "natescarlet/obsidian-content-addressed-attachments",
     "error": "failed to hash main.js",
     "since": "2026-11-30T11:29:12Z"
   },
+  "context-trees": {
+    "repo": "theluckystrike/context-trees",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:56Z"
+  },
+  "craft-link-repair": {
+    "repo": "theluckystrike/craft-link-repair",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:24Z"
+  },
   "crosspost-studio": {
     "repo": "yorha2b0826/crosspost-studio",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:53:09Z"
+    "since": "2026-12-14T17:19:59Z"
+  },
+  "csv-glossary-lookup": {
+    "repo": "theluckystrike/csv-glossary-lookup",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:50Z"
+  },
+  "csv-schema-linter": {
+    "repo": "theluckystrike/csv-schema-linter",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:44Z"
   },
   "daily-five": {
     "repo": "0libote/daily-five",
@@ -77,17 +187,72 @@
   "daily-note-creator": {
     "repo": "mario-holubar/obsidian-daily-note-creator",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:46Z"
+    "since": "2026-12-14T17:19:37Z"
+  },
+  "date-property-alerts": {
+    "repo": "theluckystrike/date-property-alerts",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:29:14Z"
+  },
+  "daylio-backup-import": {
+    "repo": "theluckystrike/daylio-backup-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:32Z"
+  },
+  "diaro-backup-import": {
+    "repo": "theluckystrike/diaro-backup-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:25Z"
+  },
+  "discussion-brief-cards": {
+    "repo": "theluckystrike/discussion-brief-cards",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:15Z"
+  },
+  "dot-diagrams": {
+    "repo": "theluckystrike/dot-diagrams",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:00Z"
   },
   "emaki-video-generator": {
     "repo": "hanshs474/emaki-obsidian",
     "error": "no GitHub releases found",
     "since": "2026-11-23T09:53:51Z"
   },
+  "embed-outline": {
+    "repo": "theluckystrike/embed-outline",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:52Z"
+  },
+  "embedded-text-finder": {
+    "repo": "theluckystrike/embedded-text-finder",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:12Z"
+  },
+  "enterprise-issue-cards": {
+    "repo": "theluckystrike/enterprise-issue-cards",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:17Z"
+  },
+  "fence-file-export": {
+    "repo": "theluckystrike/fence-file-export",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:51Z"
+  },
+  "fixation-reader": {
+    "repo": "theluckystrike/fixation-reader",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:17Z"
+  },
   "flashcard-learning": {
     "repo": "gaetanmuck/obsidian-flashcard-learning",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:45Z"
+    "since": "2026-12-14T17:19:36Z"
+  },
+  "flatten-table": {
+    "repo": "theluckystrike/flatten-table",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:53Z"
   },
   "fleeting-notes-obsidian": {
     "repo": "fleetingnotes/fleeting-notes-obsidian",
@@ -97,17 +262,42 @@
   "flomo-zip-import": {
     "repo": "iblinkq/Flomo2Obsidian",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:54:01Z"
+    "since": "2026-12-14T17:20:44Z"
+  },
+  "fountain-reference-panel": {
+    "repo": "theluckystrike/fountain-reference-panel",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:30Z"
   },
   "free-image-to-video": {
     "repo": "hanshs474/fitv-obsidian",
     "error": "no GitHub releases found",
     "since": "2026-11-23T09:53:50Z"
   },
+  "frontmatter-link-repair": {
+    "repo": "theluckystrike/frontmatter-link-repair",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:31Z"
+  },
+  "glossary-term-audit": {
+    "repo": "theluckystrike/glossary-term-audit",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:49Z"
+  },
+  "glyphcall-voice": {
+    "repo": "nutshell2000/glyphcall-voice-obsidian",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T17:14:19Z"
+  },
   "harness-homebase": {
     "repo": "rickgaocn-create/obsidian-homebase",
     "error": "no GitHub releases found",
     "since": "2026-06-08T05:40:09Z"
+  },
+  "heading-link-sync": {
+    "repo": "theluckystrike/heading-link-sync",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:52Z"
   },
   "heading-shift": {
     "repo": "malelestudyhome/heading-shift",
@@ -117,7 +307,7 @@
   "hemingway-mode": {
     "repo": "jobedom/obsidian-hemingway-mode",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:46Z"
+    "since": "2026-12-14T17:19:37Z"
   },
   "hexo-auto-updater": {
     "repo": "lifeodyssey/obsidian-hexo-auto-update",
@@ -129,45 +319,85 @@
     "error": "no GitHub releases found",
     "since": "2026-05-18T05:15:27Z"
   },
+  "hr-fold-stop": {
+    "repo": "theluckystrike/hr-fold-stop",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:15Z"
+  },
   "hugo-sync": {
     "repo": "crayhuang/Obsidian-Hugo-Sync",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:47Z"
+    "since": "2026-12-14T17:19:38Z"
+  },
+  "icon-frontmatter-mirror": {
+    "repo": "theluckystrike/icon-frontmatter-mirror",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:30:20Z"
   },
   "image-share": {
     "repo": "iqijun/obsidian-image-share",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:48Z"
+    "since": "2026-12-14T17:19:40Z"
   },
   "incremental-reading-toolkit": {
     "repo": "kja140/incremental-reading",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:53:05Z"
+    "since": "2026-12-14T17:19:56Z"
   },
   "infostacker": {
     "repo": "taskscape/InfostackerPlugin",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:46Z"
+    "since": "2026-12-14T17:19:38Z"
   },
   "inkflow": {
     "repo": "quangnd159/inkflow",
     "error": "no GitHub releases found",
     "since": "2026-11-02T08:17:02Z"
   },
-  "jpeg-xl": {
-    "repo": "jackskip22/rapier-plugins",
-    "error": "failed to hash main.js",
-    "since": "2026-12-07T10:53:52Z"
+  "joplin-import": {
+    "repo": "theluckystrike/joplin-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:30:59Z"
+  },
+  "journey-import": {
+    "repo": "theluckystrike/journey-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:19Z"
+  },
+  "jsonpath-vault-query": {
+    "repo": "theluckystrike/jsonpath-vault-query",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:44Z"
   },
   "jujutsu-sync": {
     "repo": "daemon-404/obsidian-jujutsu-sync",
     "error": "no GitHub releases found",
     "since": "2026-09-14T06:51:29Z"
   },
+  "junit-failure-notes": {
+    "repo": "theluckystrike/junit-failure-notes",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:53Z"
+  },
   "kakoune": {
     "repo": "yukaii/codemirror-kakoune",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:53:11Z"
+    "since": "2026-12-14T17:20:02Z"
+  },
+  "kami-ui": {
+    "repo": "kmor8/Kami-UI",
+    "error": "failed to hash main.js",
+    "since": "2026-12-14T17:21:28Z"
+  },
+  "kanban-draft-vault": {
+    "repo": "theluckystrike/kanban-draft-vault",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:16Z"
+  },
+  "kanban-embed": {
+    "repo": "theluckystrike/kanban-embed",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:53Z"
   },
   "kavel-image-generator": {
     "repo": "hanshs474/kavel-obsidian",
@@ -177,27 +407,42 @@
   "kindle-transformation": {
     "repo": "tristan0929/Kindle-Transformation",
     "error": "failed to hash manifest.json",
-    "since": "2026-12-07T10:52:51Z"
+    "since": "2026-12-14T17:19:43Z"
   },
   "letterboxd-mirror": {
     "repo": "diego-vicente/obsidian-letterboxd-mirror-plugin",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:54Z"
+    "since": "2026-12-14T17:19:46Z"
   },
   "lightbox": {
     "repo": "jackcipher/obsidian-lightbox",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:54Z"
+    "since": "2026-12-14T17:19:46Z"
   },
   "linb-sync": {
     "repo": "linb-dev/SYNC-PUBLIC",
     "error": "no GitHub releases found",
     "since": "2026-10-26T06:57:11Z"
   },
+  "lingxi-bridge": {
+    "repo": "cyber-bike1949/LingXi1949",
+    "error": "failed to hash main.js",
+    "since": "2026-12-14T17:20:04Z"
+  },
+  "live-template-results": {
+    "repo": "theluckystrike/live-template-results",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:17Z"
+  },
+  "local-citation-page-jump": {
+    "repo": "theluckystrike/local-citation-page-jump",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:48Z"
+  },
   "local-graphql": {
     "repo": "twistoy/obsidian-local-graphql",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:46Z"
+    "since": "2026-12-14T17:19:37Z"
   },
   "locale-mirror": {
     "repo": "exekit-dev/Locale-Mirror",
@@ -207,7 +452,7 @@
   "magneto": {
     "repo": "vishal-go/magneto",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:57Z"
+    "since": "2026-12-14T17:19:48Z"
   },
   "md-journal": {
     "repo": "timspace-bot/md-journal",
@@ -217,12 +462,12 @@
   "memos-ai-sync-plus": {
     "repo": "erbanku/obsidian-memos-ai-sync",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:56Z"
+    "since": "2026-12-14T17:19:47Z"
   },
   "misskey-connector": {
     "repo": "minimarimo3/Obsidian-plugin-for-Misskey",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:46Z"
+    "since": "2026-12-14T17:19:38Z"
   },
   "monolithos": {
     "repo": "silas-zhen/monolithos-plugin",
@@ -239,80 +484,270 @@
     "error": "no GitHub releases found",
     "since": "2026-04-04T09:51:24Z"
   },
+  "note-ris-export": {
+    "repo": "theluckystrike/note-ris-export",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:29Z"
+  },
+  "note-word-comments": {
+    "repo": "theluckystrike/note-word-comments",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:28Z"
+  },
   "obsidian-fuzzytag": {
     "repo": "adriandersen/obsidian-fuzzytag",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:44Z"
+    "since": "2026-12-14T17:19:36Z"
   },
   "obsidian-gitlab-issues": {
     "repo": "benr77/obsidian-gitlab-issues",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:44Z"
+    "since": "2026-12-14T17:19:36Z"
   },
   "obsiminal": {
     "repo": "mainhatduy/obsiminal",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:53:12Z"
+    "since": "2026-12-14T17:20:02Z"
+  },
+  "openapi-spec-viewer": {
+    "repo": "theluckystrike/openapi-spec-viewer",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:44Z"
+  },
+  "opml-note-import": {
+    "repo": "theluckystrike/opml-note-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:13Z"
   },
   "page-gallery": {
     "repo": "tokenshift/obsidian-page-gallery",
     "error": "no GitHub releases found",
     "since": "2026-04-04T09:45:30Z"
   },
+  "pandoc-crossref-preview": {
+    "repo": "theluckystrike/pandoc-crossref-preview",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:49Z"
+  },
+  "paragraph-enter": {
+    "repo": "theluckystrike/paragraph-enter",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:29:42Z"
+  },
+  "paragraph-spell-focus": {
+    "repo": "theluckystrike/paragraph-spell-focus",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:28:29Z"
+  },
+  "parallel-paragraph-reader": {
+    "repo": "theluckystrike/parallel-paragraph-reader",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:50Z"
+  },
+  "pdf-cover-cards": {
+    "repo": "theluckystrike/pdf-cover-cards",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:52Z"
+  },
+  "pdf-quote-join": {
+    "repo": "theluckystrike/pdf-quote-join",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:50Z"
+  },
   "peerpedia": {
     "repo": "peerpedia/peerpedia",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:54:01Z"
+    "since": "2026-12-14T17:20:44Z"
   },
   "pi-ide-context": {
     "repo": "andy8647/pi-ide-context",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:53:17Z"
+    "since": "2026-12-14T17:20:07Z"
+  },
+  "plain-text-tables": {
+    "repo": "theluckystrike/plain-text-tables",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:30:59Z"
+  },
+  "pocket-letter-chords": {
+    "repo": "theluckystrike/pocket-letter-chords",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:48Z"
+  },
+  "pocket-markwhen": {
+    "repo": "theluckystrike/pocket-markwhen",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:20Z"
+  },
+  "pocket-symbolic-solver": {
+    "repo": "theluckystrike/pocket-symbolic-solver",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:29Z"
   },
   "progress-clocks": {
     "repo": "tokenshift/obsidian-progress-clocks",
     "error": "no GitHub releases found",
     "since": "2026-04-04T09:48:56Z"
   },
+  "properties-pdf-export": {
+    "repo": "theluckystrike/properties-pdf-export",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:29:13Z"
+  },
   "pt-url-helper": {
     "repo": "kndshein/obsidian-pt-url-helper",
     "error": "no GitHub releases found",
     "since": "2026-04-04T09:49:40Z"
-  },
-  "publy": {
-    "repo": "turlamai/publy",
-    "error": "failed to hash main.js",
-    "since": "2026-12-07T10:54:03Z"
   },
   "python-lab-plugin": {
     "repo": "cristianvasquez/obsidian-lab",
     "error": "no GitHub releases found",
     "since": "2026-04-04T09:43:18Z"
   },
+  "rednotebook-backup-import": {
+    "repo": "theluckystrike/rednotebook-backup-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:31Z"
+  },
+  "regulus-sync": {
+    "repo": "trevorwe252-arch/Regulus-Sync",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T17:19:28Z"
+  },
+  "remnote-json-import": {
+    "repo": "theluckystrike/remnote-json-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:25Z"
+  },
+  "research-source-review": {
+    "repo": "theluckystrike/research-source-review",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:49Z"
+  },
+  "retraction-review-queue": {
+    "repo": "theluckystrike/retraction-review-queue",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:49Z"
+  },
+  "saloon": {
+    "repo": "collierking/saloon-obsidian",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T15:27:01Z"
+  },
+  "scene-notes-to-fountain": {
+    "repo": "theluckystrike/scene-notes-to-fountain",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:30Z"
+  },
+  "search-operators": {
+    "repo": "theluckystrike/search-operators",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:54Z"
+  },
+  "secret-parcel": {
+    "repo": "theluckystrike/secret-parcel",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:19Z"
+  },
   "sequence": {
     "repo": "imrezaalie/Sequence",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:54:10Z"
+    "since": "2026-12-14T17:20:49Z"
+  },
+  "shared-tex-preamble": {
+    "repo": "theluckystrike/shared-tex-preamble",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:32Z"
+  },
+  "shortcuts-bridge": {
+    "repo": "theluckystrike/shortcuts-bridge",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:01Z"
   },
   "solo-ttrpg-notation": {
     "repo": "zeruhur/obsidian-lonelog",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:54Z"
+    "since": "2026-12-14T17:19:45Z"
   },
   "spark": {
     "repo": "crossgen-ai-public/crossgen-spark-obsidian-plugin",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:53Z"
+    "since": "2026-12-14T17:19:45Z"
   },
   "split-web-viewer-modifier": {
     "repo": "hucy/split-link-router",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:50Z"
+    "since": "2026-12-14T17:19:42Z"
+  },
+  "standard-notes-import": {
+    "repo": "theluckystrike/standard-notes-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:12Z"
+  },
+  "steady-inline-math": {
+    "repo": "theluckystrike/steady-inline-math",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:30Z"
+  },
+  "substack-export-import": {
+    "repo": "theluckystrike/substack-export-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:46Z"
+  },
+  "subtitle-sentence-miner": {
+    "repo": "theluckystrike/subtitle-sentence-miner",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:44Z"
   },
   "sun-home": {
     "repo": "shiyi-sun/obsidian-plugins-sun-home",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:53:39Z"
+    "since": "2026-12-14T17:20:23Z"
+  },
+  "sync-churn-watch": {
+    "repo": "theluckystrike/sync-churn-watch",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:18Z"
+  },
+  "table-csv-encoding": {
+    "repo": "theluckystrike/table-csv-encoding",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:28:30Z"
+  },
+  "table-row-links": {
+    "repo": "theluckystrike/table-row-links",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:15Z"
+  },
+  "tag-properties": {
+    "repo": "theluckystrike/tag-properties",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:29:12Z"
+  },
+  "task-date-links": {
+    "repo": "theluckystrike/task-date-links",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:56Z"
+  },
+  "task-field-labels": {
+    "repo": "theluckystrike/task-field-labels",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:16Z"
+  },
+  "task-format-bridge": {
+    "repo": "theluckystrike/task-format-bridge",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:28:30Z"
+  },
+  "tbx-term-import": {
+    "repo": "theluckystrike/tbx-term-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:50Z"
+  },
+  "thebrain-import": {
+    "repo": "theluckystrike/thebrain-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:23Z"
   },
   "ticktick-quickadd-task": {
     "repo": "heymoosh/ticktick-quick-add-obsidian",
@@ -324,10 +759,30 @@
     "error": "no GitHub releases found",
     "since": "2026-10-26T06:45:08Z"
   },
+  "tint": {
+    "repo": "huasan-labs/obsidian-tint",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T17:18:04Z"
+  },
+  "toggl-mobile-timer": {
+    "repo": "theluckystrike/toggl-mobile-timer",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:56Z"
+  },
+  "translation-token-audit": {
+    "repo": "theluckystrike/translation-token-audit",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:49Z"
+  },
   "type-zen-mode": {
     "repo": "ilgamgabdullin/obsidian-typezen",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:52:47Z"
+    "since": "2026-12-14T17:19:39Z"
+  },
+  "vault-loss-alarm": {
+    "repo": "theluckystrike/vault-loss-alarm",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:19Z"
   },
   "veida-image-generator": {
     "repo": "hanshs474/veida-obsidian",
@@ -338,6 +793,16 @@
     "repo": "romantic-black/obsidain-vika-sync",
     "error": "no GitHub releases found",
     "since": "2026-04-04T09:45:27Z"
+  },
+  "vimwiki-import": {
+    "repo": "theluckystrike/vimwiki-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:43Z"
+  },
+  "visual-line-numbers": {
+    "repo": "theluckystrike/visual-line-numbers",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:26:54Z"
   },
   "wayback-linker": {
     "repo": "real-fruit-snacks/wayback-linker",
@@ -352,16 +817,31 @@
   "window-collapse": {
     "repo": "gquental/obsidian-window-collapse",
     "error": "failed to hash manifest.json",
-    "since": "2026-12-07T10:52:44Z"
+    "since": "2026-12-14T17:19:35Z"
+  },
+  "word-count-property": {
+    "repo": "theluckystrike/word-count-property",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:29:12Z"
   },
   "xhs-product-search": {
     "repo": "gitbins/xhs-product-search",
     "error": "failed to hash main.js",
-    "since": "2026-12-07T10:53:23Z"
+    "since": "2026-12-14T17:20:13Z"
   },
-  "zotero-library": {
-    "repo": "kndaniel/Zotero-Library",
+  "zettelkasten-archive-import": {
+    "repo": "theluckystrike/zettelkasten-archive-import",
     "error": "no GitHub releases found",
-    "since": "2026-11-16T09:38:09Z"
+    "since": "2026-12-14T16:27:43Z"
+  },
+  "zim-notebook-import": {
+    "repo": "theluckystrike/zim-notebook-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:12Z"
+  },
+  "zoho-znote-import": {
+    "repo": "theluckystrike/zoho-znote-import",
+    "error": "no GitHub releases found",
+    "since": "2026-12-14T16:27:47Z"
   }
 }

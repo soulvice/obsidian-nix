@@ -14,6 +14,16 @@
     "error": "could not determine latest rev (no releases, tags, or commits)",
     "since": "2026-10-26T07:46:35Z"
   },
+  "gallery-marginalia": {
+    "repo": "theluckystrike/notemods-theme-gallery-marginalia",
+    "error": "could not determine latest rev (no releases, tags, or commits)",
+    "since": "2026-12-14T17:29:03Z"
+  },
+  "mex": {
+    "repo": "emanon4/obsidian-mex-theme",
+    "error": "could not determine latest rev (no releases, tags, or commits)",
+    "since": "2026-12-14T17:30:05Z"
+  },
   "night-owl": {
     "repo": "AstroAir/obsidian-night-owl",
     "error": "could not determine latest rev (no releases, tags, or commits)",
