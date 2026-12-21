@@ -3,8 +3,8 @@
     "repo": "734theme/734obsidian",
     "name": "734",
     "description": "",
-    "rev": "1.0.0",
-    "hash": "sha256-v7020MZKzNj9cDet3K7/vjgHEbbXJKJUt9ORDmgrKgE="
+    "rev": "1.1.0",
+    "hash": "sha256-WVxdTGQ/dGWk/cksykA5d4iRV06gaFRzGIZnY8/P+ws="
   },
   "80s-neon": {
     "repo": "deathau/80s-Neon-for-Obsidian.md",
@@ -99,10 +99,10 @@
   },
   "adwaita": {
     "repo": "birneee/obsidian-adwaita-theme",
-    "rev": "75efcbbd6a89abc04265b467997fb60638de9157",
-    "hash": "sha256-snjCfPNMUhfHxD+4WGSSvHnvoMhRS03KxOmZwYULMTM=",
     "name": "Adwaita",
-    "description": ""
+    "description": "",
+    "rev": "1.1.0",
+    "hash": "sha256-mecMT130Etv/E0TWGKHqXVkvgKW+bAAe6qhSKtag5Ho="
   },
   "adwaita-flexoki": {
     "repo": "chillbok/obsidian-adwaita-flexoki",
@@ -132,12 +132,19 @@
     "rev": "1.0.6",
     "hash": "sha256-ZR2g1NF/F6O/pwRPClOWkvDgPebgVZZXqD0ZTX57nX4="
   },
+  "aero-landscape": {
+    "repo": "rockchewer/aero-landscape-obsidian",
+    "name": "Aero Landscape",
+    "description": "",
+    "rev": "1.0.1",
+    "hash": "sha256-5Zt/xs7f40oZP0h3D50zUvStNAgJiPOYq1G8xFmnXlQ="
+  },
   "aero-sea": {
     "repo": "rockchewer/aero-sea-obsidian",
     "name": "Aero Sea",
     "description": "",
-    "rev": "1.0.3",
-    "hash": "sha256-CCj9/w78+15Bl5YsJJSA4RhNqrLaWbW5bf/ePUmKO/E="
+    "rev": "1.0.4",
+    "hash": "sha256-dylnGe0IJRNNd5AeJapvPrxmrnmVK0ZMojVUXTTVNvI="
   },
   "aether-core": {
     "repo": "cosmicseafox/Aether-Core",
@@ -174,6 +181,90 @@
     "rev": "1.0.2",
     "hash": "sha256-SrrqbV7zE3oKRSyiWeZQDKP3MqH1UgaueskzRyZMh70="
   },
+  "ags-aurora": {
+    "repo": "omeggadaddy/AGS-Aurora",
+    "name": "AGS Aurora",
+    "description": "",
+    "rev": "1.2.1",
+    "hash": "sha256-f5Hz5AW58vQ8cHOn2SI+FVXDsnpPj8GzwF4CojDRJAU="
+  },
+  "ags-blacksite": {
+    "repo": "omeggadaddy/AGS-Blacksite",
+    "name": "AGS Blacksite",
+    "description": "",
+    "rev": "1.2.1",
+    "hash": "sha256-oDRCheNte5oLwmmtr0BE7Myh3evIDZy6PBU0LZrE9tk="
+  },
+  "ags-deepwater": {
+    "repo": "omeggadaddy/AGS-Deepwater",
+    "name": "AGS Deepwater",
+    "description": "",
+    "rev": "1.2.1",
+    "hash": "sha256-10VrjQVrpfAazZNU88Ekkn1SB3LC7k8hXP0bo7EAsGM="
+  },
+  "ags-folio": {
+    "repo": "omeggadaddy/AGS-Folio",
+    "name": "AGS Folio",
+    "description": "",
+    "rev": "1.2.1",
+    "hash": "sha256-h3XF+9rVC3DjgPulsF4mMKSmy+bvJ9pGDOO6Xudm2BQ="
+  },
+  "ags-meridian": {
+    "repo": "omeggadaddy/AGS-Meridian",
+    "name": "AGS Meridian",
+    "description": "",
+    "rev": "1.2.1",
+    "hash": "sha256-OlNhih/wbnZCNGtnySuhxinZExE3PgImNqSfla+fWRk="
+  },
+  "ags-meridian-2": {
+    "repo": "omeggadaddy/AGS-Meridian-2",
+    "name": "AGS Meridian 2",
+    "description": "",
+    "rev": "2.3.0",
+    "hash": "sha256-lOUYHiZuwML/+WgAi4xumrR7B1OdY+P6Uuco7KZAfxo="
+  },
+  "ags-night-grid": {
+    "repo": "omeggadaddy/AGS-Night-Grid",
+    "name": "AGS Night Grid",
+    "description": "",
+    "rev": "1.2.1",
+    "hash": "sha256-KyKvogwW46yzK3Jo51pBlEctP/ZdshJJ7OiXTID3QmQ="
+  },
+  "ags-orbital": {
+    "repo": "omeggadaddy/AGS-Orbital",
+    "name": "AGS Orbital",
+    "description": "",
+    "rev": "1.2.1",
+    "hash": "sha256-5lS5FZ6VD6lhogP8Nw1py6YZIU0OgEvdEo7bU/qHttU="
+  },
+  "ags-redline": {
+    "repo": "omeggadaddy/AGS-Redline",
+    "name": "AGS Redline",
+    "description": "",
+    "rev": "1.2.1",
+    "hash": "sha256-RGl7f02edW9mcKO3+RHZynP1KOTd2on5Ah9q7H3b37Q="
+  },
+  "ags-ronin": {
+    "repo": "omeggadaddy/AGS-Ronin",
+    "name": "AGS Ronin",
+    "description": "",
+    "rev": "1.2.1",
+    "hash": "sha256-ZFSk3RYu/OI/r2iNDJQF1h/ZOxZfkfECvi4kDmPhWPQ="
+  },
+  "ags-slate": {
+    "repo": "omeggadaddy/AGS-Slate",
+    "name": "AGS Slate",
+    "description": "",
+    "rev": "1.2.2",
+    "hash": "sha256-P1vuYhJ5K+k1yi2e7jLS2eQ5gwdyyKOOkl+yLYA3MsA="
+  },
+  "ags-vice": {
+    "repo": "omeggadaddy/AGS-Vice",
+    "name": "AGS Vice",
+    "description": "",
+    "rev": "1.2.1",
+    "hash": "sha256-DNXL055ZUyGUAVU99VQ0liCNn37PbfCv8Wl+crqDw14="
+  },
   "aino": {
     "repo": "quanru/aino-obsidian-theme",
     "name": "Aino",
@@ -185,8 +276,8 @@
     "repo": "sltsh/aion",
     "name": "Aion",
     "description": "",
-    "rev": "1.3.1",
-    "hash": "sha256-G7288wmxs+pyOzeDTMwzqefiwgSPwdugL3euiheQRFc="
+    "rev": "1.4.1",
+    "hash": "sha256-cP+r6kzSDy4SC4IQGYsp8Gsy5PSwZvVQGa6lVXKotlA="
   },
   "air": {
     "repo": "punkyard/obsidian-theme-air",
@@ -395,8 +486,8 @@
     "repo": "jotafurtado/ardentia",
     "name": "Ardentia",
     "description": "",
-    "rev": "1.0.6",
-    "hash": "sha256-z5mqt+vGLWmApc0CPY3bH2TA5mlmMx67PAXg9B84uFA="
+    "rev": "1.0.7",
+    "hash": "sha256-YMpeT9OFhsE3I4hCV5zVncrGxDAtUFrNk6HcvUutMz0="
   },
   "ardoise": {
     "repo": "generalentropy/obsidian-ardoise",
@@ -418,6 +509,13 @@
     "description": "",
     "rev": "1.0.1",
     "hash": "sha256-ck3Q9BGY9vuvmZ2cWyMPuDPkEPHNw9IJLrLxy1S7zF0="
+  },
+  "armarius": {
+    "repo": "apoapsis138/obsidian-armarius-theme",
+    "name": "Armarius",
+    "description": "",
+    "rev": "1.1.1",
+    "hash": "sha256-MEmqDYjA6VADZiE2T98iyg37S8gjIOmQn2S2WJSejww="
   },
   "ars-magna": {
     "repo": "mediapathic/obsidian-arsmagna-theme",
@@ -633,8 +731,8 @@
     "repo": "flowing-abyss/obsidian-base16-default-dark",
     "name": "Base16 Default Dark",
     "description": "",
-    "rev": "4.4.10",
-    "hash": "sha256-T1mMUR7Pn9pbwJb0o0DPeA1cF7Lv8HuPgBfqm4teLtY="
+    "rev": "4.4.11",
+    "hash": "sha256-XfwrALCXcYzSQBauKLgFJ/jv/SAMInqycueUC7jsxus="
   },
   "base2tone": {
     "repo": "deathau/Base2Tone-For-Obsidian.md",
@@ -677,6 +775,13 @@
     "description": "",
     "rev": "1.0.0",
     "hash": "sha256-VIl7TXMYmpwsqOIIdkpN0cWOfUWoNTbhjL83lEPMROU="
+  },
+  "belle-ink": {
+    "repo": "uvmplus/belle-ink",
+    "name": "Belle Ink",
+    "description": "",
+    "rev": "1.1.0",
+    "hash": "sha256-ghlW/WmxQ7P6Y+rUh9b//IH8EKbQrKp7A8tVKkKoDqw="
   },
   "biggs": {
     "repo": "briancbiggs/biggs-obsidian-theme",
@@ -1151,8 +1256,8 @@
     "repo": "jrayas/obsidian-calm-page",
     "name": "Calm Page",
     "description": "",
-    "rev": "1.0.3",
-    "hash": "sha256-+kJx+nMQvYhr1eTuEm6YWFnX3LhNzFAtBUU4kBARe+A="
+    "rev": "1.0.8",
+    "hash": "sha256-2XzfPbA7u3aU08oVANPmRihkC3FqTcKQQGHdLhnnNvM="
   },
   "camena": {
     "repo": "splendidissimemendax/Camena",
@@ -1202,6 +1307,13 @@
     "hash": "sha256-iMRQA00KI0vxwwtcNf3z5WGotmVqKsJJiVaIkFAg3i4=",
     "name": "",
     "description": ""
+  },
+  "carta-calda": {
+    "repo": "davideriboli/Obsidian-Carta-Calda",
+    "name": "Carta Calda",
+    "description": "",
+    "rev": "1.1.0",
+    "hash": "sha256-ttwJRkBgTdq5RZ2HBarRbEvHrujIhGkcmexpMN1TfkY="
   },
   "cascadian": {
     "repo": "m2tthewk/cascadian-obsidian-theme",
@@ -1319,8 +1431,8 @@
     "repo": "anarcadia/chuanban-highcontrast-green",
     "name": "chuanban-green",
     "description": "",
-    "rev": "1.1.1",
-    "hash": "sha256-b05PG4vqwbfIKM8DI4sji7g76jqmOLXbDw2i/+1pjfo="
+    "rev": "1.1.2",
+    "hash": "sha256-Mbfc4UiWqGScP7t97+An5qgkUyulq4MUe0IslWcV4go="
   },
   "cinderpaper": {
     "repo": "adnan0-im/Cinderpaper",
@@ -1438,8 +1550,8 @@
     "repo": "yishentu/claudian-theme",
     "name": "Claudian",
     "description": "",
-    "rev": "0.1.4",
-    "hash": "sha256-NNihiOwJYNXI4pny+YJkk4XzrpsBiynQpF8xCNGHmNk="
+    "rev": "0.1.5",
+    "hash": "sha256-PUzyRnaxeqRkmiCdU7B0k+otW/RRPlPWPeoKQ0pjbnA="
   },
   "clawdia": {
     "repo": "theshield2594/clawdia-obsidian-theme",
@@ -1678,6 +1790,13 @@
     "description": "",
     "rev": "1.6.9",
     "hash": "sha256-hw6kDSno3+WGfZ5/FmKpyR6L6Rj1+JJta07lrahnn+0="
+  },
+  "cotton-and-petals": {
+    "repo": "shivbcw/cotton-and-petals",
+    "name": "Cotton and Petals",
+    "description": "",
+    "rev": "1.2.11",
+    "hash": "sha256-DxebsB2SBSQVopnItTl+gGURh+npAvFIUK4vLCxGOO8="
   },
   "countryside-dark-claude": {
     "repo": "peter-squentz/obsidian-countryside-dark-claude",
@@ -1935,8 +2054,8 @@
     "repo": "camargo9/obsidian-darkmatter",
     "name": "DarkMatter",
     "description": "",
-    "rev": "1.0.7",
-    "hash": "sha256-V/Kuf1kFu0ugGDmF8YTafUx99KrQ7cCdoeQg0i3nib8="
+    "rev": "1.0.13",
+    "hash": "sha256-GnYFyDALeoHiFvhgoUbrwKfRstPGx5Jsx/rHFzr4ez0="
   },
   "darkrune": {
     "repo": "doritosuai/darkrune",
@@ -2057,6 +2176,13 @@
     "rev": "1.0.2",
     "hash": "sha256-HI5rXZYfpI03lND6risbB+yfIvNaLM3TodahZ0vEASA="
   },
+  "desheelabs-aurora": {
+    "repo": "desheelabs/desheelabs-aurora-theme",
+    "name": "DesheeLabs Aurora",
+    "description": "",
+    "rev": "0.1.3",
+    "hash": "sha256-oNLRgHViKFAHY0C/GZ0T7MpgizLGbgjl26HX8WqVmjw="
+  },
   "deskmate": {
     "repo": "lykantonio/obsidian-deskmate",
     "name": "Deskmate",
@@ -2099,19 +2225,26 @@
     "rev": "1.0.1",
     "hash": "sha256-Azc9hb/BzxcsT3c89e5PlKmpk3CSC01UJ+3lCDgiwM4="
   },
+  "digitvaultloot-hleruc": {
+    "repo": "digitalsorceress/obsidian-DigitVaultLoot-HLERUC",
+    "name": "DigitVaultLoot-HLERUC",
+    "description": "",
+    "rev": "0.1.2",
+    "hash": "sha256-sFA1D9dN8tN13AAGI7pGlp0BrggcDSWWWGgCReo72mE="
+  },
   "digitvaultloot-pleruc": {
     "repo": "digitalsorceress/obsidian-DigitVaultLoot-PLERUC",
     "name": "DigitVaultLoot-PLERUC",
     "description": "",
-    "rev": "0.1.1",
-    "hash": "sha256-JS8zfdWP6wXibkHolTqRZak77BULbqbFALXkp7tdoIY="
+    "rev": "0.1.3",
+    "hash": "sha256-w62RY+tpmEmv5StLR1o6cXtEp0dbVY1rjjnAfwaC9NY="
   },
   "digitvaultloot-plseru": {
     "repo": "digitalsorceress/obsidian-DigitVaultLoot-PLSERU",
     "name": "DigitVaultLoot-PLSERU",
     "description": "",
-    "rev": "0.1.1",
-    "hash": "sha256-oBqHD9ECg4UMtvxqHgsQ2huyKy0gG/NGguUW5LvKv1s="
+    "rev": "0.1.3",
+    "hash": "sha256-QTd+vrIAXC+lZP2t2ZiQMOBne62V79aeejFHPk5MtYo="
   },
   "discordian": {
     "repo": "radekkozak/discordian",
@@ -2141,12 +2274,26 @@
     "rev": "1.0.0",
     "hash": "sha256-tQnJ1BDEgCHdLRP9HEQEz/A9OVfd2QlOBtnhKaB3N68="
   },
+  "dnarts": {
+    "repo": "dnarts/dnarts-theme",
+    "name": "Dnarts",
+    "description": "",
+    "rev": "1.0.3",
+    "hash": "sha256-jKL9pGbAByQca5bjbMEIfMqH9ShXPyv8pc4wTmtJzIA="
+  },
   "docgen": {
     "repo": "iammaxim/obsidian-docgen-theme",
     "name": "Docgen",
     "description": "",
     "rev": "0.2.0",
     "hash": "sha256-d7rrSqHH8TgsZQW0c/33O7iuxdVNBat3c2AaIBeZpxI="
+  },
+  "dolce": {
+    "repo": "norason666/dolce-obsidian",
+    "name": "Dolce",
+    "description": "",
+    "rev": "1.0.2",
+    "hash": "sha256-MXtkk0OS9jmpEbUFPkuFwJKSNTiw9BR1przTeJTzMkM="
   },
   "dolch": {
     "repo": "futurecreator/obsidian-dolch-theme",
@@ -2229,7 +2376,7 @@
     "repo": "jopp-gh/Obsidian-Dune84",
     "name": "Dune",
     "description": "",
-    "rev": "2.6.36",
+    "rev": "2.6.45",
     "hash": "sha256-YAgbJ8ZYnEoyaZDHBwJ1x65dkPmKwYxo0zuueW3q3PY="
   },
   "dunite": {
@@ -2243,8 +2390,8 @@
     "repo": "nekoshift777i/obsidian-duotone",
     "name": "Duotone",
     "description": "",
-    "rev": "1.0.0",
-    "hash": "sha256-EgM0kmam/8MaFtJjSPTPT+ZmvbPWl2AVQ5C91tbLU5Q="
+    "rev": "1.1.0",
+    "hash": "sha256-gfyrPk/FkogjE32ZOBnZ4474T+/sAwzHwjC2jSfkF8w="
   },
   "duskstone": {
     "repo": "xwtaidev/obsidian-duskstone-theme",
@@ -2315,6 +2462,13 @@
     "description": "",
     "rev": "0.1.0",
     "hash": "sha256-6zWSHX9QqHKp+dEefjt7XwiIXvWgudE9fHtctz0EK3M="
+  },
+  "eduba-note": {
+    "repo": "changjonglee96/eduba-note-Obsidian-Theme",
+    "name": "Eduba Note",
+    "description": "",
+    "rev": "3.0.1",
+    "hash": "sha256-88pnjXNXrNWYoGrWQ8ccj2ZgskGUaAXGz+S+s+2DUyk="
   },
   "ef-maris-dark": {
     "repo": "spwx/obsidian-ef-maris-dark",
@@ -2512,6 +2666,13 @@
     "rev": "1.3.0",
     "hash": "sha256-+Zd5+UMFarSUFwv+EzKXZExVI41DzAj6JK+PM03WUxw="
   },
+  "eva": {
+    "repo": "ghostblade141/eva",
+    "name": "eva",
+    "description": "",
+    "rev": "2.2.1",
+    "hash": "sha256-qtMZNtcDmrAFILdOe8wm5qp+HdUX4crBXMXARYrXlGo="
+  },
   "evangelion": {
     "repo": "xero/evangelion.obsidian",
     "rev": "1.2.3",
@@ -2609,6 +2770,13 @@
     "description": "",
     "rev": "0.1.0",
     "hash": "sha256-gJ5aHI+lTo2hjzk5IGsRO4BmqOfm9ClGqh4KEYcoqW0="
+  },
+  "factorybetter": {
+    "repo": "liuziddd/obsidian-factorybetter",
+    "name": "FactoryBetter",
+    "description": "",
+    "rev": "1.0.0",
+    "hash": "sha256-wRgmeesI81PKy3Y7CGXR0cClveWYa9+wj636q4Rj7NY="
   },
   "faded": {
     "repo": "joshkasap/Obsidian-Faded-Theme",
@@ -2820,6 +2988,13 @@
     "rev": "1.0.1",
     "hash": "sha256-IRIFxoCw7lxqclujhnft3ksNp497Taa7jIXbGYSizPA="
   },
+  "forest-and-cream": {
+    "repo": "gryg/obsidian-forest-cream",
+    "name": "Forest and Cream",
+    "description": "",
+    "rev": "1.1.1",
+    "hash": "sha256-2lB1GdPCocrfZP98MNiRmg9cMk+RwPP78EEUT4kJyQA="
+  },
   "forest-phosphor": {
     "repo": "steven-theuerl/forest-phosphor-obsidian",
     "name": "Forest Phosphor",
@@ -2964,8 +3139,8 @@
     "repo": "bengutteridge1/obsidian-gilt",
     "name": "Gilt",
     "description": "",
-    "rev": "1.0.4",
-    "hash": "sha256-gT0bRzQubcBBdgyX5doU3aCdl6zNYqjHUk+5dK9a0d0="
+    "rev": "1.0.6",
+    "hash": "sha256-R/8fJuAtRytBmud2jsfJ2yl2vlPQDDFsPXvTGUqT7BM="
   },
   "ginnungagap": {
     "repo": "shaktoth/Ginnungagap-Obsidian-Theme",
@@ -3076,8 +3251,8 @@
     "repo": "flyingfolder/obsidian-glassive",
     "name": "Glassive",
     "description": "",
-    "rev": "1.5.10",
-    "hash": "sha256-SQvCxGba4b1yHzrrA9nbzj2sVDy4q9rWFNjj2cSNz9o="
+    "rev": "1.5.14",
+    "hash": "sha256-aWUOJmli2A3JJXR039yJEB+RqlrGfNwfuOP8IoULaSs="
   },
   "glassmind": {
     "repo": "m3hransh/glassmind-obsidian-theme",
@@ -3085,6 +3260,13 @@
     "description": "",
     "rev": "983931ad0d8975047ae69be8bacb7bc8dafa46b0",
     "hash": "sha256-RKDRN5h+WsW32Ui5ohDWUko7KhOvg2ofxxVEMgGYU+M="
+  },
+  "glint": {
+    "repo": "artsbymat/obsidian-glint-theme",
+    "name": "Glint",
+    "description": "",
+    "rev": "1.0.1",
+    "hash": "sha256-1VHv09vcMfpasvn91KZiRmOCzVIKuuK13IpYVzfKNFI="
   },
   "glow": {
     "repo": "real-fruit-snacks/obsidian-glow",
@@ -3198,6 +3380,13 @@
     "rev": "2.2.2",
     "hash": "sha256-ozJFTYpsh0oEHUuGl6hNSd5mzZDc8o/R3YalJ+RsaJI="
   },
+  "hacker-blue": {
+    "repo": "saimehsan/hacker-blue-obsidian",
+    "name": "Hacker Blue",
+    "description": "",
+    "rev": "1.1.0",
+    "hash": "sha256-0Ux2oP8Di68TGVueNSIFcPOWO9LQo+q9XHElOa0sXfY="
+  },
   "hackpuntes": {
     "repo": "javierolmedo/obsidian-hackpuntes-theme",
     "name": "Hackpuntes",
@@ -3307,8 +3496,8 @@
     "repo": "erykjj/helix",
     "name": "Helix",
     "description": "",
-    "rev": "1.0.4",
-    "hash": "sha256-OnlqVMYnknvRXYMm88rh4OwXNc49sFCJU4LYDSFI10Q="
+    "rev": "1.1.2",
+    "hash": "sha256-NbvuS98MIAMTzmdWjQeoGqnxI8tty6md1MXfahx9g3g="
   },
   "hermes-crystal": {
     "repo": "faizulahasun-cloud/hermes-crystal",
@@ -3414,6 +3603,13 @@
     "description": "",
     "rev": "1.2.0",
     "hash": "sha256-xy0S3KnGoA0cZc4KNNx/M3LcPe8NFGFhb8iLen8ouPQ="
+  },
+  "hubbamax": {
+    "repo": "agrippa1027/obsidian-hubbamax",
+    "name": "Hubbamax",
+    "description": "",
+    "rev": "1.0.0",
+    "hash": "sha256-HE6LlZQoG1ke8STv18iOPUDHDOJ4A+Zx5Q20DHdd9N4="
   },
   "hulk": {
     "repo": "pgalliford/Obsidian-theme-Incredible-Hulk",
@@ -3636,8 +3832,8 @@
     "repo": "matthew-pot/obsidian-japanese-paper",
     "name": "Japanese Paper (Torinoko)",
     "description": "",
-    "rev": "1.1.3",
-    "hash": "sha256-yZxU/4RrMw+sUgWhfgUgHw2qZKAVh+rQfy626y2q4Yc="
+    "rev": "1.1.5",
+    "hash": "sha256-7FtBelm0CJWgiUowb6kVUWno5CA8HFQBmGRjjGe0wRY="
   },
   "jetbrains-thinkrail": {
     "repo": "khaister/obsidian-jetbrains-thinkrail",
@@ -3706,8 +3902,8 @@
     "repo": "alcx224/Kanagawa-Nvim-for-Obsidian",
     "name": "Kanagawa Nvim",
     "description": "",
-    "rev": "1.4.1",
-    "hash": "sha256-0iNzHq75/+jifoeav8zeU+ZL67xMKXQ2POC4FNdQEAI="
+    "rev": "1.5.2",
+    "hash": "sha256-Xkz1aZZs5svPVwtV134TKGHNTlYGQ4Nb6liDKrsJ87Y="
   },
   "kanagawa-palette": {
     "repo": "kmkkiii/obsidian-kanagawa-theme",
@@ -3741,15 +3937,15 @@
     "repo": "lukokaravan-cloud/karadigm",
     "name": "Karadigm",
     "description": "",
-    "rev": "0.8.0",
-    "hash": "sha256-bs9Y5hWd4zOsGf8ZLRgvYalQpEOlZP6ta1tENfz00CA="
+    "rev": "0.8.1",
+    "hash": "sha256-VnbS/AwFZrqpmgKIKhcv+lpEy7+5GSPpAcxbRbGYJrI="
   },
   "keli365-paper": {
     "repo": "keli365/keli365-paper-css",
     "name": "Keli365 Paper",
     "description": "",
-    "rev": "1.0.0",
-    "hash": "sha256-UpPip5tYYd8X8G26swRsAujLo2Axgg9lkEY9WMt6NZ4="
+    "rev": "1.1.0",
+    "hash": "sha256-Gcu4lp5H0zZJXFiIv65Tbwu3jfapLq0UG7q/PmEdhtA="
   },
   "keyline": {
     "repo": "badtobad/obsidian-keyline",
@@ -3769,8 +3965,8 @@
     "repo": "hanagatacyouitirou-collab/obsidian-kioku-theme",
     "name": "Kioku",
     "description": "",
-    "rev": "1.0.0",
-    "hash": "sha256-6BJN4LGnxIEBGHIn0/Km8R7fUkBcVo84/UWdksfBG7o="
+    "rev": "1.0.1",
+    "hash": "sha256-HfAmkphsk9HaMD68YxgDpglLZkVJokb1R9nf19s6xUE="
   },
   "kirei": {
     "repo": "rushi-cheulwar/Kirei",
@@ -3778,6 +3974,13 @@
     "description": "",
     "rev": "1.0.0",
     "hash": "sha256-JRAYxJfioHb5C99xUgmybM0WsgmjtoIY/y6G+AQTaIQ="
+  },
+  "kissa": {
+    "repo": "rwendell/obsidian-kissa",
+    "name": "Kissa",
+    "description": "",
+    "rev": "1.0.0",
+    "hash": "sha256-Vhapp8Cp+S/gPxYc3N1lZ5B1r7Xx76A0wHvuvn8ZwkA="
   },
   "kiwi-mono": {
     "repo": "c-sooyoung/kiwi-mono-obsidian-theme",
@@ -3792,6 +3995,13 @@
     "description": "",
     "rev": "1.0.1",
     "hash": "sha256-EzWafseSZ5drLsprdd6a3oLYPCZIJqzI2tAIxh1e3Sk="
+  },
+  "knurl": {
+    "repo": "knurl-theme/obsidian",
+    "name": "Knurl",
+    "description": "",
+    "rev": "1.0.11",
+    "hash": "sha256-CIbJsDWuPgyiXg/vQpkS0b3HKSSL009vOMzU+gfwjzw="
   },
   "konban": {
     "repo": "ashotis/konban",
@@ -3839,8 +4049,8 @@
     "repo": "agiledolphin/lamplit",
     "name": "Lamplit",
     "description": "",
-    "rev": "1.13.3",
-    "hash": "sha256-Q3R3di790a6idgVg3eHzf+Y35YALpPkogwW6iM7q8EY="
+    "rev": "1.13.5",
+    "hash": "sha256-3AoLWmDPS7cUOe78KkuuxEAE75h4X5auwxIqssaiR7E="
   },
   "lancer-os": {
     "repo": "shaktoth/LancerOS-Obsidian-Theme",
@@ -3874,8 +4084,8 @@
     "repo": "leon4z/obsidian-lark-theme",
     "name": "Lark",
     "description": "",
-    "rev": "1.0.7",
-    "hash": "sha256-E9Ko0KFfO+6cqRajmBP6VblxA9kuMQFycJq+zALxDO0="
+    "rev": "1.0.8",
+    "hash": "sha256-fgiGJk2Xli1BH+Ic9tRPS0zu5AQTkdsa7scOyOTqzWY="
   },
   "latex": {
     "repo": "benf2004/Obsidian-LaTeX-Theme",
@@ -3904,6 +4114,13 @@
     "description": "",
     "rev": "1.0.2",
     "hash": "sha256-NORQ7uZlSWhLzQEb3AN9ZnQtVSL8ET3Wst4KIjBLkXQ="
+  },
+  "lavender-dimmed": {
+    "repo": "stevanfreeborn/obsidian-lavender-dimmed",
+    "name": "Lavender Dimmed",
+    "description": "",
+    "rev": "1.0.0",
+    "hash": "sha256-8RAYFBezwgOEBG9LPvP4fxL0KcWdMRzF9VNtBtAL2EQ="
   },
   "lavender-mist": {
     "repo": "quinta0/Lavender-Mist",
@@ -3951,8 +4168,8 @@
     "repo": "letswritetw/lets-sail",
     "name": "Lets Sail",
     "description": "",
-    "rev": "1.1.1",
-    "hash": "sha256-yz9Lij4rGXVk5v5K3+xHGJ5dD/0hzZNUjoV93+lKNmM="
+    "rev": "1.1.2",
+    "hash": "sha256-oR6lM5QaxzTjLtqAXaA29rmtNF70RqmeJ8jgClwgisc="
   },
   "lexmechanic": {
     "repo": "orpheus-21/lexmechanic-theme",
@@ -4002,6 +4219,13 @@
     "description": "",
     "rev": "1.2.0",
     "hash": "sha256-kXtcaGemjYox6Lh8ReTazLfyvMhsyW1wB5EPhtk4YSg="
+  },
+  "linendarker": {
+    "repo": "liuziddd/obsidian-linendarker",
+    "name": "LinenDarker",
+    "description": "",
+    "rev": "1.0.0",
+    "hash": "sha256-rHwE24khc4vqnZGiZVMP6QL/1vad9Kb+wHsXjO0WS1g="
   },
   "liquid-glass": {
     "repo": "xumintian/obsidian-liquid-glass",
@@ -4084,8 +4308,8 @@
     "repo": "4-humans/lucent-glass",
     "name": "Lucent Glass",
     "description": "",
-    "rev": "0.4.4",
-    "hash": "sha256-hnjqSUssYzWlG6ECjQjbjCroXd0sN66Q/09SBQ5coi0="
+    "rev": "1.0.3",
+    "hash": "sha256-H45l6VihcBLXvup3+z90gZaF3ilBm99IgwsQXwjbVFI="
   },
   "lucid": {
     "repo": "bsbbera/lucid-obsidian",
@@ -4717,6 +4941,13 @@
     "name": "",
     "description": ""
   },
+  "moonlit": {
+    "repo": "ryukabe/obsidian-moonlit",
+    "name": "Moonlit",
+    "description": "",
+    "rev": "1.1.0",
+    "hash": "sha256-EhlNKftLhwIZDfLXl3SqpMfx4PlPMiMaaQTG3nNU0AE="
+  },
   "moonpetal": {
     "repo": "slasto/Moonpetal",
     "name": "Moonpetal",
@@ -4903,8 +5134,8 @@
     "repo": "27escape/neon-work-theme",
     "name": "Neon Work",
     "description": "",
-    "rev": "1.1.2",
-    "hash": "sha256-5G+wqo+iS9Zi9UipjIqp5umitHONNhVmFQY/segnX8Q="
+    "rev": "1.1.3",
+    "hash": "sha256-WO/4FciYKuOl8qoWxaMFU71WnFbuWqsCovu0AHXY3DM="
   },
   "neonflux": {
     "repo": "laddtnov/Neonflux",
@@ -4961,6 +5192,13 @@
     "description": "",
     "rev": "1.1.0",
     "hash": "sha256-FmvlirtvGzxUiZkBdOuZ2BWu3FQREEqqALCfhaPsO9Q="
+  },
+  "new-dark": {
+    "repo": "compadrejunior/obsidian-theme-new-dark",
+    "name": "New Dark",
+    "description": "",
+    "rev": "0.1.0",
+    "hash": "sha256-6XBTFzv0QdWWzG49arR3ruHWsOK0zj/8mG6ohyBqj3U="
   },
   "newspaper": {
     "repo": "mladenpr/Newspaper",
@@ -5263,6 +5501,13 @@
     "rev": "1.0.0",
     "hash": "sha256-iNwpR5RRkTGPIA/jJVoh+VTNVWQdXkPUm86RL0aEB8Q="
   },
+  "o-ink": {
+    "repo": "ownaka/obsidian-o-ink",
+    "name": "O-Ink",
+    "description": "",
+    "rev": "1.0.3",
+    "hash": "sha256-Y8l9z+TKsLoleTd3EO0gCwmoix6M8E7NpkvKeSCXxcw="
+  },
   "oak-phosphor": {
     "repo": "helder-maneco/Oak-Phosphor",
     "name": "Oak Phosphor",
@@ -5302,8 +5547,8 @@
     "repo": "switchblade34/Oxford-Brookes-Racing-Autonomous-Obsidian-Theme",
     "name": "OBRA",
     "description": "",
-    "rev": "1.0.5",
-    "hash": "sha256-oXd8vEd6TlZVBTmJyW2hrAi28PDMobJanRceE7FxuNA="
+    "rev": "1.1.1",
+    "hash": "sha256-v348jW/NY6I0SqFKgp1R9yaQYpRdKhFV9W/rNt0VvxA="
   },
   "obsdn-dark-rmx": {
     "repo": "cannibalox/Obsdn-dark-rmx",
@@ -5652,8 +5897,8 @@
     "repo": "viraj-s15/obsidian-oxocarbon-grey",
     "name": "Oxocarbon Grey",
     "description": "",
-    "rev": "1.0.1",
-    "hash": "sha256-pdqLyBy4gNKB0ELhFMtSry7EVL26kcHY5FS6gtVNN2E="
+    "rev": "1.0.2",
+    "hash": "sha256-12qmkMh5jvtc4nn8qm9ea4s1vJ5AvnbkTDNQFq5rFJI="
   },
   "oxygen": {
     "repo": "davidvkimball/obsidian-oxygen",
@@ -5697,6 +5942,13 @@
     "name": "",
     "description": ""
   },
+  "pannyabsurdtheme": {
+    "repo": "panny-absurdit45/PannyAbsurdTheme",
+    "name": "PannyAbsurdTheme",
+    "description": "",
+    "rev": "1.0.0",
+    "hash": "sha256-ssIldrtbmCR+84cgC4qJY6prR1hhMJze06z8NiWqoOs="
+  },
   "panorama": {
     "repo": "magmabits/Panorama-Theme",
     "name": "Panorama",
@@ -5738,6 +5990,13 @@
     "description": "",
     "rev": "1.5.1",
     "hash": "sha256-ff8DYIvBCpen4GkmH+jRTa9rEPQfN4en/aLSznRrYWs="
+  },
+  "paperback": {
+    "repo": "loltim/paperback-obisidian-theme",
+    "name": "Paperback",
+    "description": "",
+    "rev": "1.0.2",
+    "hash": "sha256-ekkb+O2BrxziA8jQp6Pudl+xfSCMGzmEw+hv0rpcOio="
   },
   "paperglow": {
     "repo": "cloudy-liu/Paperglow-Theme",
@@ -5794,6 +6053,13 @@
     "description": "",
     "rev": "1.1.1",
     "hash": "sha256-85hXjtvXDd7nzybuffr0ib7KgIkrs4Z9BMdaLZmiSYw="
+  },
+  "pelagic-glass": {
+    "repo": "alexxhchen-nu/pelagic-glass",
+    "name": "Pelagic Glass",
+    "description": "",
+    "rev": "0.1.1",
+    "hash": "sha256-r+5JFpQFXEwdS0HS9ELrSt/5kpxOaqoaWZLRXmG3dqY="
   },
   "pensea": {
     "repo": "y15865708228-pixel/pensea-theme",
@@ -6093,8 +6359,8 @@
     "repo": "voi-tech/obsidian-primary-simplified",
     "name": "Primary Simplified",
     "description": "",
-    "rev": "26.12.1",
-    "hash": "sha256-yeqJqhGG+mVDzLIVK+efmxk86DmMaxNxZffav20r898="
+    "rev": "26.12.2",
+    "hash": "sha256-QKOD2BAmzsEEyuKhkdBXM5nKtRfwCT0AlgffOHNd8Ro="
   },
   "prime": {
     "repo": "rivea0/obsidian-prime",
@@ -6492,8 +6758,8 @@
     "repo": "ddspog/obsidian-ribbons-theme",
     "name": "Ribbons",
     "description": "",
-    "rev": "1.1.0",
-    "hash": "sha256-cofSSSCsyPWIxh5/OcES/SYD9ly6uR+svKf70mU/dqY="
+    "rev": "1.1.1",
+    "hash": "sha256-FGxFN69tgq78vsSYHcjb4Sc7SaXuHD4dk9cXl6/9SmU="
   },
   "rift": {
     "repo": "rifts-obsidian-laboratory/rift",
@@ -6730,8 +6996,8 @@
     "repo": "ouatis/obsidian-scriptorium",
     "name": "Scriptorium",
     "description": "",
-    "rev": "0.25.1",
-    "hash": "sha256-99Hr0qqxDaChP31Vrt1nMYH4ionnwqLyChILBOMebeQ="
+    "rev": "0.25.2",
+    "hash": "sha256-Dcvqo4u4p3OZgFUL5vl+wh5MfSO7ndi/MxxiOpC+DmM="
   },
   "sea-glass": {
     "repo": "kstew1017/obsidian-sea-glass-theme",
@@ -6774,6 +7040,13 @@
     "description": "",
     "rev": "0.1.3",
     "hash": "sha256-qDNov+BN3HVEqwMTMYD7u8ILGW4KLYHdWZTQmN+ZPag="
+  },
+  "seojae": {
+    "repo": "takjakim/obsidian-seojae",
+    "name": "Seojae",
+    "description": "",
+    "rev": "1.1.1",
+    "hash": "sha256-4d/ryNkGjHf5v0X2MvS73+V2DYZ/kk0vYpm+LLN3lQA="
   },
   "sequoia": {
     "repo": "michael-andreuzza/sequoia-obsidian",
@@ -6865,6 +7138,13 @@
     "description": "",
     "rev": "1.0.0",
     "hash": "sha256-4/i76d/jB77sAoPdqc4whSneqUUEd7x8JafIWGNZOno="
+  },
+  "signal9": {
+    "repo": "nishanthavva/obsidian-signal9",
+    "name": "Signal9",
+    "description": "",
+    "rev": "1.0.2",
+    "hash": "sha256-NPS8GcqiSqCBQlOTb47MTB0cJ0ftyi5GNIRJeZRUyso="
   },
   "sil-ui": {
     "repo": "abdulkader-safi/obsidian-sil-ui-theme",
@@ -7206,8 +7486,8 @@
     "repo": "letschips/obsidian-still",
     "name": "Still",
     "description": "",
-    "rev": "0.24.12",
-    "hash": "sha256-iZ+1RCoGj83quLdipKRp1bC/Ul4JVeQXcqEtIWn8MA0="
+    "rev": "0.25.2",
+    "hash": "sha256-gzsNzUI4eDOx2h1qb58bvj/kVs4ulfy3gc3d6ia+F44="
   },
   "stillhaven": {
     "repo": "im3sk/stillhaven-obsidian-theme",
@@ -7236,6 +7516,13 @@
     "description": "",
     "rev": "2.1.0",
     "hash": "sha256-Hj9MY2jSjJW6Xj7yn0CMjI1bb9urZiWEW5woTcME+Hw="
+  },
+  "stormy-weather": {
+    "repo": "davideriboli/Obsidian-Stormy-Weather",
+    "name": "Stormy Weather",
+    "description": "",
+    "rev": "1.0.0",
+    "hash": "sha256-Cn9sc0VOkABgv6kDJr0I2pfNikpyAQVvosoclXRItD0="
   },
   "storyboard-frames": {
     "repo": "theluckystrike/notemods-theme-storyboard-frames",
@@ -7395,8 +7682,8 @@
     "repo": "krishnanefx/obsidian-tahoe-theme",
     "name": "Tahoe",
     "description": "",
-    "rev": "1.3.1",
-    "hash": "sha256-VmjwPgwuQKRyexIlwzQS9TCLJKAXChCetlC7BAFvLaQ="
+    "rev": "1.3.5",
+    "hash": "sha256-tPcDFHe68LlDE0HXIJ0CnHUbqoJ9d+aIshMXfaE5r24="
   },
   "tangerine-neue": {
     "repo": "mattbirchler/tangerine-neue-obsidian",
@@ -7486,8 +7773,8 @@
     "repo": "dubefab/obsidian-TerraFlow",
     "name": "TerraFlow",
     "description": "",
-    "rev": "4.31.1",
-    "hash": "sha256-fSNKumTBkHHQDQikqpSeotmZGjHnTqkeJ07m1Z/l6fk="
+    "rev": "4.31.7",
+    "hash": "sha256-RWH9Eh8+vf5nGk8+f48xn/SNTN4/kWv9vKdAJGgZT3M="
   },
   "the-grid": {
     "repo": "mkenway01-cloud/obsidian-the-grid",
@@ -7654,8 +7941,8 @@
     "repo": "oczko24/Obsidian-transparent",
     "name": "Transparent",
     "description": "",
-    "rev": "2.5.188",
-    "hash": "sha256-EPXqa8agcSrLNh1mCspC7XDyj194QR/5zBJaycoexuk="
+    "rev": "2.5.189",
+    "hash": "sha256-m99J05SJ37rpQlcfGh33XD4U393hOECjJvZw1OCx4wE="
   },
   "treatise": {
     "repo": "koltensaccount/obsidian-treatise",
@@ -7822,8 +8109,8 @@
     "repo": "antonabbac/unsent-letters",
     "name": "unsent-letters",
     "description": "",
-    "rev": "2.0.0",
-    "hash": "sha256-z9GdBDw75m3O6+++ADIZ8vuk+ppI+XbPoc3Fg44sXqs="
+    "rev": "2.1.0",
+    "hash": "sha256-M3og6arA3OTFnx+5HcEYp88taltLm9otNR0nGwzfWho="
   },
   "ursa": {
     "repo": "obsidian-ezs/obsidian-ursa",
@@ -7860,6 +8147,13 @@
     "name": "Vanilla Palettes",
     "description": ""
   },
+  "vanta-black": {
+    "repo": "idealyx/Obsidian-VantaBlack-Theme",
+    "name": "Vanta Black",
+    "description": "",
+    "rev": "1.1.1",
+    "hash": "sha256-PdoU9VPGTL43/0n948+5pfU9SjrfYEFj/DuI2Mu1g4Q="
+  },
   "vaporwave-void": {
     "repo": "mattycm1193-sys/Vaporwave_Void-Dark_Mode-Obsidian_Theme",
     "name": "Vaporwave Void",
@@ -7887,6 +8181,13 @@
     "description": "",
     "rev": "1.0.1",
     "hash": "sha256-lfLpg9xefC/f7RHX5klyB2jX2XGyuCsk+qtbGDKaAFI="
+  },
+  "veil": {
+    "repo": "keqing996/ob-theme-veil",
+    "name": "Veil",
+    "description": "",
+    "rev": "1.0.2",
+    "hash": "sha256-OyWd4LRgWn+J9O2JrSPzb0/+5crfyhWhUCj6kF7R6Wc="
   },
   "vellum": {
     "repo": "rohith-am/Obsidian-Vellum",
@@ -8069,6 +8370,13 @@
     "description": "",
     "rev": "2.1.0",
     "hash": "sha256-3LdIcFfmmYeN+Pp2RuZVfly8gr3mlHFLdKZ5RACJv/U="
+  },
+  "vortex-void": {
+    "repo": "usser33/Vortex-Void",
+    "name": "Vortex Void",
+    "description": "",
+    "rev": "0.2.14",
+    "hash": "sha256-hQF/JL9O8nA/u84HRoJRTvsqZa28iZeRtQMnnJNbvX4="
   },
   "vs-code": {
     "repo": "cxw91/obsidian-vscode-theme",
@@ -8382,43 +8690,43 @@
     "repo": "eugenezimin/z-glass",
     "name": "Z-Glass",
     "description": "",
-    "rev": "1.0.1",
-    "hash": "sha256-E8XzalZcu/poAi5pSFWoTxuhYkQQGasXaukf3tF4v8s="
+    "rev": "1.1.2",
+    "hash": "sha256-5FcrC4RH7sW+PZgFVKPpCClOgTDYMBEFZff45Z+BbHA="
   },
   "zacess": {
     "repo": "zacesshq/obsidian-theme",
     "name": "Zacess",
     "description": "",
-    "rev": "1.3.0",
-    "hash": "sha256-4T1752H7ZrybksoI3nlvgSygzGyCtP+aPPnaKVuHg9w="
+    "rev": "1.4.0",
+    "hash": "sha256-NH+Sgep4jx7oY2UZZclNUfNIj7CeYKEl9n7gIeoLW4w="
   },
   "zacess-cream": {
     "repo": "zacesshq/obsidian-theme-cream",
     "name": "Zacess Cream",
     "description": "",
-    "rev": "1.3.0",
-    "hash": "sha256-C89Vi9J1dSgyF19/EsQZNbX1OF+dNDSd2xQklAYSOgo="
+    "rev": "1.4.0",
+    "hash": "sha256-CqmE+LfFN59gtMScCQsMQ2Es3wXnUJojeC8MsMFNV1Q="
   },
   "zacess-deep-contrast": {
     "repo": "zacesshq/obsidian-theme-deep-contrast",
     "name": "Zacess Deep Contrast",
     "description": "",
-    "rev": "1.3.0",
-    "hash": "sha256-D93N4n1Y2YyiW7g3XJFR8YoBeAsoBO2QNoc+/90sQb0="
+    "rev": "1.4.0",
+    "hash": "sha256-uQGY5Qf2QOFEha/nd+5BUiy4k9us6aO2YuuPDP0eduA="
   },
   "zacess-high-contrast": {
     "repo": "zacesshq/obsidian-theme-high-contrast",
     "name": "Zacess High Contrast",
     "description": "",
-    "rev": "1.3.0",
-    "hash": "sha256-ivfFqKW2tnEoXJ/6A8Eq4W4HjDqAO8wyIeJl6v5wIJQ="
+    "rev": "1.4.0",
+    "hash": "sha256-ttEwih5F0d3XNG8lOcFVtMrkv3qiO5OlCa45510bFF4="
   },
   "zacess-warm": {
     "repo": "zacesshq/obsidian-theme-warm",
     "name": "Zacess Warm",
     "description": "",
-    "rev": "1.3.0",
-    "hash": "sha256-CBhsBTHb7GjqCzH6jiO6AdEuaR9it4qWMLFLYvtRbYg="
+    "rev": "1.4.0",
+    "hash": "sha256-mZpO490K4Vvl54aCu7fAY87ReAD3TWTeF17Q0CL/m/U="
   },
   "zario": {
     "repo": "nazarioricardo/zario-obsidian",
